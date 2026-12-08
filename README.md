@@ -6,6 +6,7 @@
 
 Building reliable Linux & Docker infrastructure, automating deployments, and hardening production servers.
 
+[![Telegram](https://img.shields.io/badge/Telegram-@jowexsa-161b22?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/jowexsa)
 [![Email](https://img.shields.io/badge/Email-gribanov.0812%40gmail.com-161b22?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:gribanov.0812@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-juw3x-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juw3x)
 
@@ -35,5 +36,5 @@ Building reliable Linux & Docker infrastructure, automating deployments, and har
 ---
 
 <div align="center">
-  <sub>Available for VPS / Docker security audits, production hardening, and DevOps consulting — feel free to reach out via email.</sub>
+  <sub>Available for VPS / Docker security audits, production hardening, and DevOps consulting — reach out via Telegram or email.</sub>
 </div>
