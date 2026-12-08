@@ -13,15 +13,6 @@ Building reliable Linux & Docker infrastructure, automating deployments, and har
 
 ---
 
-### What I Do
-
-- **Production Hardening & Security Audits** — SSH, UFW/nftables, Docker isolation, TLS, monitoring & automated backups.
-- **Infrastructure as Code & GitOps** — reproducible cloud & VPS setups with Terraform, Ansible, Docker Compose, and CI/CD pipelines.
-- **Observability & Automation** — self-hosted monitoring stacks, log rotation, alerting, and CLI tooling in Go / Python / Bash.
-- **Cloud Cost Optimization** — migrating bloated cloud setups to lean, secure self-hosted VPS infrastructure.
-
----
-
 ### Tech Stack
 
 <p align="left">
