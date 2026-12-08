@@ -22,19 +22,6 @@ Building reliable Linux & Docker infrastructure, automating deployments, and har
 
 ---
 
-### Featured Projects
-
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| **[vpsguard](https://github.com/juw3x/vpsguard)** | `Go` · `Linux` · `Docker` | Zero-dependency CLI security auditor for Linux VPS, Docker & TLS hosts with HTML/JSON reports and remediation scripts. |
-| **[terraform-aws-infrastructure](https://github.com/juw3x/terraform-aws-infrastructure)** | `Terraform` · `AWS` | Modular IaC setup for production AWS infrastructure. |
-| **[gitops-platform](https://github.com/juw3x/gitops-platform)** | `GitOps` · `Shell` | Automated GitOps deployment workflow and platform configs. |
-| **[monitoring-stack](https://github.com/juw3x/monitoring-stack)** | `Docker` · `Observability` | Ready-to-deploy self-hosted monitoring & alerting stack. |
-| **[cicd-template](https://github.com/juw3x/cicd-template)** | `Docker` · `CI/CD` | Reusable pipeline and container build templates. |
-| **[ya-gorod](https://github.com/juw3x/ya-gorod)** | `Flutter` · `Dart` | Mobile city guide & local services application. |
-
----
-
 <div align="center">
   <sub>Available for VPS / Docker security audits, production hardening, and DevOps consulting — reach out via Telegram or email.</sub>
 </div>
